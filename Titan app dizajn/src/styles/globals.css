@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent-lime: #D4FF00;
+  --color-accent-aqua: #00E5FF;
+  --color-accent-purple: #B794F4;
+  --color-accent-orange: #FF9500;
+  --color-accent-pink: #FF2D55;
+  --color-accent-ice: #E8F4F8;
+  --color-accent-red: #FF3B30;
+  --color-accent-teal: #5AC8FA;
+  --color-accent-gold: #FFD700;
+  
+  --color-dark-bg-start: #070707;
+  --color-dark-bg-end: #121212;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
