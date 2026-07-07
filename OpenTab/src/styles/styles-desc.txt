@@ -1,0 +1,41 @@
+index.css
+Glavni ulazni CSS fajl koji samo importuje sve ostale stilove pravilnim redosledom: prvo osnova, zatim shared UI, pa owner stranice.
+
+tokens.css
+Sadrži globalne dizajn promenljive: boje, radius vrednosti, širinu sidebara, paddinge, glass varijable, osnovne tekst boje i senke.
+
+base.css
+Sadrži reset i osnovna pravila za celu aplikaciju: box-sizing, body pozadinu, font, linkove, dugmad, inpute, slike i scrollbar.
+
+layout.css
+Sadrži osnovni layout aplikacije: app wrapper, glavni sadržaj, page layout, header karticu, naslove, header akcije, canvas container i elegantne razdelne linije.
+
+sidebar.css
+Sadrži kompletan izgled leve navigacije: sidebar, brand, profil korisnika, role badge, navigacione sekcije, aktivne linkove, footer i responsive sakrivanje sidebara.
+
+ui.css
+Sadrži zajedničke UI elemente koji se koriste na više strana: glass dugmad, action dugmad, status pillove, badge elemente, empty state, toast i segmented slider.
+
+forms.css
+Sadrži zajedničke forme i kontrole: search input, modal inpute, textarea, dropdown, category dropdown listu, number input, upload preview, preview card i shape option kontrole.
+
+modals.css
+Sadrži globalni izgled modala: overlay, modal container, header, close dugme, body, footer, akcije, modal dugmad, confirm modal i osnovna goal modal podešavanja.
+
+owner-menu.css
+Sadrži stilove samo za vlasnikov meni: menu layout, filter red, kartice stavki, sliku stavke, cenu, kategoriju, opcije i doplate, category manager i item picker.
+
+owner-staff.css
+Sadrži stilove za vlasnikovu stranicu osoblja: filtere, tabelu zaposlenih, redove, avatar, status zaposlenog, akcije, preview karticu i responsive prikaz za manje ekrane.
+
+owner-staff-details.css
+Sadrži stilove za detalje zaposlenog: header, back dugme, profil karticu, tabove, KPI kartice, smene, performanse, grafik, top stavke i ciljeve zaposlenog.
+
+owner-venue-map.css
+Sadrži stilove za admin konfiguraciju mape lokala: teksture poda, sektore, stolove, stolice, zoom/pan canvas, kontrole mape, preview stola i QR/deletion sekcije.
+
+owner-analytics.css
+Sadrži stilove za analytics dashboard: period selector, custom range, date picker, kalendar, KPI kartice, grafik prihoda, top stavke, heatmap, goals panel, performance tabelu i goal modal.
+
+Napomena:
+U projektu fajlovi treba da se zovu tačno ovako, bez dodataka tipa (2), (3), (4). Ako su skinuti iz chata kao base(4).css ili index(2).css, preimenuj ih u base.css i index.css pre ubacivanja u src/styles.
